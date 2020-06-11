@@ -11,6 +11,7 @@
 - Stress Testing
 - Interop with legacy Java libraries
 - Data migrations
+- Test/Random Data Generation
 
 # Additional Resources
 - [Running with Scissors by Stuart Halloway](https://www.youtube.com/watch?v=Qx0-pViyIDU)
